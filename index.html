@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Sofia Lopez">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the magic of Mexico City, from ancient pyramids to modern art.">
+    <meta name="keywords" content="Mexico City, CDMX, Travel Guide, Teotihuacan, Frida Kahlo">
+    <title>CDMX | The City of Palaces</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+            line-height: 1.5em;
+            text-align: left;
+            margin: 0;
+            padding: 0;
+            background-color: #fcfcfc;
+            color: #1a1a1a;
+        }
+
+        header, main, section, footer {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            height: 31vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(Mexico-City.jpg) center/cover no-repeat;
+            color: white;
+            text-align: center;
+            margin-bottom: 60px;
+            max-width: 100%;
+            border-bottom: 15px solid #006341;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 5rem;
+            margin: 0;
+            letter-spacing: -2px;
+        }
+
+        .header-tagline {
+            font-weight: 856;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            border-top: 6px solid #C8102E;
+            padding-top: 13px;
+            margin-top: 31px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #006341;
+            margin-bottom: 30px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: #C8102E;
+            margin-top: 0;
+        }
+
+        p, li {
+            max-width: 40em;
+            margin-bottom: 2em;
+            font-weight: 300;
+            font-size: 1.1rem;
+        }
+
+        .intro-text {
+            font-size: 1.4rem;
+            line-height: 1.6em;
+            color: #444;
+            border-left: 4px solid #C8102E;
+            padding-left: 30px;
+            margin: 60px 0;
+        }
+
+        .attraction-block {
+            margin-bottom: 100px;
+            padding-bottom: 50px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .attraction-img {
+            float: right;
+            width: 450px;
+            height: auto;
+            margin-left: 40px;
+            margin-bottom: 20px;
+            filter: grayscale(20%);
+            transition: filter 0.3s ease;
+        }
+
+        .attraction-img:hover {
+            filter: grayscale(0%);
+        }
+
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+
+        .cite-link {
+            display: block;
+            font-size: 0.75rem;
+            color: #999;
+            margin-bottom: 5px;
+            text-decoration: none;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #006341;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 3px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #C8102E;
+        }
+
+        .stats-grid {
+            background: #006341;
+            color: white;
+            padding: 60px;
+            border-radius: 5px;
+            margin-bottom: 60px;
+        }
+
+        .stats-grid h2 { color: white; }
+
+        footer {
+            padding: 60px 20px;
+            background: #1a1a1a;
+            color: #888;
+            max-width: 100%;
+            text-align: center;
+        }
+
+        footer a { color: #ccc; }
+
+        @media (max-width: 800px) {
+            h1 { font-size: 3rem; }
+            .attraction-img {
+                float: none;
+                width: 100%;
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mexico City</h1>
+        <div class="header-tagline">CDMX | Mexico</div>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>About My Hometown</h2>
+            <p class="intro-text">
+                My hometown is Mexico City, the place I was born in. Although I only lived there until I was 6 years old, 
+                it holds many memories for me and my family. 
+                We often travel to Mexico City to visit family every year, or every couple of years if possible, 
+                to reconnect with our roots and explore the city's vibrant culture.
+            </p>
+        </section>
+
+        <section class="attraction-block clearfix">
+            <a href="https://www.flickr.com/photos/time-to-look/51859754696" class="cite-link">"Coyoac&aacute;n - Los Arcos del Jardin Centenario" by Ted McGrath, licensed under CC BY-NC-SA 2.0</a>
+            <img src="coyoacan.jpg" alt="Cobblestone street with colorful colonial buildings in Coyoac&aacute;n" class="attraction-img">
+            <h3>Coyoac&aacute;n</h3>
+            <p>
+                Known for its cobblestone streets and colonial architecture, 
+                Coyoac&aacute;n is one of the most historic and bohemian neighborhoods in the city. 
+                It was once a separate village and still retains a small-town feel, 
+                centered around the lively Plaza Hidalgo and Jard&iacute;n Centenario. isitors can enjoy artisan markets, 
+                traditional cafes, and street performers; the churros, hot chocolate, and tacos there are to die for. 
+                It is the perfect place to experience the local culture at a slower pace.
+            </p>
+            <a href="https://themaritimeexplorer.ca/2019/01/05/coyoacan/" class="btn">Learn about Coyoac&aacute;n</a>
+        </section>
+
+        <section class="attraction-block clearfix">
+            <a href="https://commons.wikimedia.org/wiki/File:Mexico_City_Metropolitan_Cathedral_-_panoramio.jpg" class="cite-link">"Mexico City Metropolitan Cathedral" by Sam Beebe/Ecotrust, licensed under CC BY-SA 3.0</a>
+            <img src="Metropolitan-Cathedral.jpg" alt="The ornate facade of the Metropolitan Cathedral in the Z&oacute;calo" class="attraction-img">
+            <h3>Z&oacute;calo and Metropolitan Cathedral</h3>
+            <p>
+                The Z&oacute;calo, or Plaza de la Constituci&oacute;n, is the massive main square at the heart of the historic center. 
+                Standing on the site of the ancient Aztec ceremonial center, it is bordered by the National Palace 
+                and the magnificent Metropolitan Cathedral. The cathedral, built over several centuries, 
+                is a masterpiece of Spanish colonial architecture with a stunning interior that reflects the deep 
+                religious and political history of the nation.
+            </p>
+            <a href="https://catedralmetropolitana.mx/" class="btn">Visit the Cathedral</a>
+        </section>
+
+        <section class="attraction-block clearfix">
+            <a href="https://commons.wikimedia.org/wiki/File:Fachada_Museo_Frida_Kahlo.jpg" class="cite-link">"Fachada de la Casa Azul" by Leonardo Daniel P&eacute;rez Bautista, licensed under CC BY-SA 4.0</a>
+            <img src="Frida-kahlo-museum.jpg" alt="Cobalt blue walls of the Frida Kahlo Museum" class="attraction-img">
+            <h3>Frida Kahlo Museum (La Casa Azul)</h3>
+            <p>
+                Located in the quiet streets of Coyoac&aacute;n, "The Blue House" is where the world-renowned artist 
+                Frida Kahlo was born, lived, and eventually passed away. The museum preserves her personal belongings, 
+                traditional Mexican folk art, and some of her most famous paintings within the bright cobalt-blue 
+                walls of her former home. Walking through the lush courtyard and her private studio offers a deeply 
+                personal look into her creative life and resilience.
+            </p>
+            <a href="https://www.museofridakahlo.org.mx/" class="btn">See the Art</a>
+        </section>
+
+        <section class="attraction-block clearfix">
+            <a href="https://mymodernmet.com/es/palacio-bellas-artes/" class="cite-link">"Palacio de Bellas Artes" by Joshua Davenport / Shutterstock, via My Modern Met</a>
+            <img src="Palacio-de-bellas-artes.jpg" alt="Gilded dome of the Palace of Fine Arts" class="attraction-img">
+            <h3>Palacio de Bellas Artes</h3>
+            <p>
+                This iconic white marble palace is the premier cultural center of Mexico City, 
+                famous for its blend of Art Nouveau and Art Deco architecture. It serves as the national stage 
+                for opera, dance, and theater, and its upper floors house massive, world-famous murals by artists like 
+                Diego Rivera and David Alfaro Siqueiros. The building is capped by a striking orange and 
+                yellow tiled dome that has become a symbol of the city's skyline.
+            </p>
+            <a href="https://palacio.bellasartes.gob.mx/" class="btn">See the Palace</a>
+        </section>
+
+        <section class="stats-grid">
+            <h2>Fast Facts</h2>
+            <ul>
+                <li><strong>Population:</strong> Over 22 million in the metro area.</li>
+                <li><strong>Elevation:</strong> 7,350 feet above sea level.</li>
+                <li><strong>Climate:</strong> Average high of 75&deg;F year-round.</li>
+                <li><strong>Language:</strong> Spanish, with over 60 indigenous languages spoken.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sofia Lopez | BATECH 189 Project 3</p>
+        <p>Google Fonts: Playfair Display and Source Sans 3.</p>
+        <p>All images used under Creative Commons/Public Domain licenses.</p>
+    </footer>
+
+</body>
+</html>
